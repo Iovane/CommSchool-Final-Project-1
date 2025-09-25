@@ -2,6 +2,6 @@
 /.idea/
 /.git/
 *.shelf/
-/*/bin
-/*/obj
+CommSchool-Final-Project-1/obj
 CommSchool-Final-Project-1.sln.DotSettings.user
+/obj/
