@@ -1,0 +1,123 @@
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "cardDetails": {
+    "cardNumber": "4111111111111111",
+    "expirationDate": "12/28",
+    "cvc": 123
+  },
+  "transactionHistory": [
+    {
+      "transactionDate": "2025-09-26T00:40:16.6743433+04:00",
+      "transactionType": "CheckBalance",
+      "amountGEL": 1000,
+      "amountUSD": 1000,
+      "amountEUR": 1000
+    },
+    {
+      "transactionDate": "2025-09-26T00:44:42.0608124+04:00",
+      "transactionType": "GetRecentTransactions",
+      "amountGEL": 0,
+      "amountUSD": 0,
+      "amountEUR": 0
+    },
+    {
+      "transactionDate": "2025-09-26T00:44:52.8444155+04:00",
+      "transactionType": "CheckBalance",
+      "amountGEL": 1000,
+      "amountUSD": 1000,
+      "amountEUR": 1000
+    },
+    {
+      "transactionDate": "2025-09-26T00:44:54.5022239+04:00",
+      "transactionType": "CheckBalance",
+      "amountGEL": 1000,
+      "amountUSD": 1000,
+      "amountEUR": 1000
+    },
+    {
+      "transactionDate": "2025-09-26T00:45:03.9820412+04:00",
+      "transactionType": "Withdraw",
+      "amountGEL": 0,
+      "amountUSD": 0,
+      "amountEUR": -343
+    },
+    {
+      "transactionDate": "2025-09-26T00:45:07.7212299+04:00",
+      "transactionType": "CheckBalance",
+      "amountGEL": 1000,
+      "amountUSD": 1000,
+      "amountEUR": 657
+    },
+    {
+      "transactionDate": "2025-09-26T00:45:18.0582635+04:00",
+      "transactionType": "Deposit",
+      "amountGEL": 0,
+      "amountUSD": 0,
+      "amountEUR": 543
+    },
+    {
+      "transactionDate": "2025-09-26T00:45:31.5227062+04:00",
+      "transactionType": "ChangePin",
+      "amountGEL": 0,
+      "amountUSD": 0,
+      "amountEUR": 0
+    },
+    {
+      "transactionDate": "2025-09-26T00:47:24.6047828+04:00",
+      "transactionType": "Conversion",
+      "amountGEL": 900,
+      "amountUSD": 0,
+      "amountEUR": 0
+    },
+    {
+      "transactionDate": "2025-09-26T00:47:37.9117221+04:00",
+      "transactionType": "GetRecentTransactions",
+      "amountGEL": 0,
+      "amountUSD": 0,
+      "amountEUR": 0
+    },
+    {
+      "transactionDate": "2025-09-26T00:48:33.1064954+04:00",
+      "transactionType": "Conversion",
+      "amountGEL": 0,
+      "amountUSD": 16.666666666666664,
+      "amountEUR": 0
+    },
+    {
+      "transactionDate": "2025-09-26T00:49:19.4456358+04:00",
+      "transactionType": "GetRecentTransactions",
+      "amountGEL": 0,
+      "amountUSD": 0,
+      "amountEUR": 0
+    },
+    {
+      "transactionDate": "2025-09-26T00:49:46.5789221+04:00",
+      "transactionType": "GetRecentTransactions",
+      "amountGEL": 0,
+      "amountUSD": 0,
+      "amountEUR": 0
+    },
+    {
+      "transactionDate": "2025-09-26T00:49:47.819347+04:00",
+      "transactionType": "GetRecentTransactions",
+      "amountGEL": 0,
+      "amountUSD": 0,
+      "amountEUR": 0
+    },
+    {
+      "transactionDate": "2025-09-26T00:49:49.1663225+04:00",
+      "transactionType": "GetRecentTransactions",
+      "amountGEL": 0,
+      "amountUSD": 0,
+      "amountEUR": 0
+    },
+    {
+      "transactionDate": "2025-09-26T00:49:51.4155133+04:00",
+      "transactionType": "GetRecentTransactions",
+      "amountGEL": 0,
+      "amountUSD": 0,
+      "amountEUR": 0
+    }
+  ]
+}
